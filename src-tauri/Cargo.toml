@@ -48,7 +48,7 @@ objc2 = "0.6"
 
 # Keeping Windows awake while something records (awake.rs); Tauri already brings this crate.
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_System_Power"] }
+windows-sys = { version = "0.101", features = ["Win32_System_Power"] }
 
 [dev-dependencies]
 reqwest.workspace = true
